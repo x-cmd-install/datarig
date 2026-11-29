@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 11946496,
       "digest": "sha256:d2e46462ba979a92a36a82defcbf522eb1213d63d10e3cce6fe0008c359eef8b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-26T04:53:25Z",
       "updated_at": "2026-11-26T04:53:27Z",
       "browser_download_url": "https://github.com/DokaDev/datarig/releases/download/v0.42.1/datarig-v0.42.1-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:da98491925d9d4f7fd35adc82219b6cdba9f9a4dea2462fea0ddf8d9ae8bf033",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-26T04:53:25Z",
       "updated_at": "2026-11-26T04:53:26Z",
       "browser_download_url": "https://github.com/DokaDev/datarig/releases/download/v0.42.1/datarig-v0.42.1-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12755538,
       "digest": "sha256:b0526dfc97bdf15b3c49162e499434a3f9195a654dbdde5b9bfbd08dd36d0d7c",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-26T04:53:25Z",
       "updated_at": "2026-11-26T04:53:26Z",
       "browser_download_url": "https://github.com/DokaDev/datarig/releases/download/v0.42.1/datarig-v0.42.1-x86_64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 557,
       "digest": "sha256:371948c04ebad71dfc41e3ba261ca15c6ed64e65026fcb5be1c09881f12d93fc",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-26T04:53:24Z",
       "updated_at": "2026-11-26T04:53:25Z",
       "browser_download_url": "https://github.com/DokaDev/datarig/releases/download/v0.42.1/SHA256SUMS"
