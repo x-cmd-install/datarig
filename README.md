@@ -14,13 +14,13 @@ x install datarig
 
 ## Code insight
 
-Total: **453,700** lines of code across **1498** files in the top 5 languages.
+Total: **462,747** lines of code across **1518** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 425,028 | 17,599 | 31,298 | 1165 |
+| Rust | 433,777 | 17,836 | 31,844 | 1185 |
 | Json | 17,094 | 0 | 0 | 232 |
-| Toml | 9,360 | 553 | 360 | 78 |
+| Toml | 9,658 | 555 | 360 | 78 |
 | Sql | 703 | 93 | 81 | 13 |
 | Sh | 528 | 135 | 33 | 10 |
 
@@ -32,44 +32,44 @@ Total: **453,700** lines of code across **1498** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.48.1` (2026-12-07)
-- **Last commit**: 2026-12-09
+- **Latest**: `v0.50.0` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 179 · **Forks**: 11 · **Open issues**: 224 · **Contributors**: 3
+- **Stars**: 181 · **Forks**: 11 · **Open issues**: 235 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 603 · **Open PRs**: 4 · **Closed issues**: 112 · **Open issues**: 112 · **Commits**: 611
+- **Releases**: 86 · **Merged PRs**: 618 · **Open PRs**: 3 · **Closed issues**: 120 · **Open issues**: 115 · **Commits**: 626
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 25 | 310 | 4 | 108 | 109 | 272 |
-| last60d | 2026-10-10 | 70 | 534 | 4 | 112 | 112 | 491 |
-| 90d | 2026-09-10 | 83 | 603 | 4 | 112 | 112 | 611 |
-| last180d | 2026-06-12 | 83 | 603 | 4 | 112 | 112 | 611 |
-| 360d | 2025-12-14 | 83 | 603 | 4 | 112 | 112 | 611 |
-| last720d | 2024-12-19 | 83 | 603 | 4 | 112 | 112 | 611 |
+| 30d | 2026-11-10 | 26 | 310 | 3 | 107 | 110 | 287 |
+| last60d | 2026-10-11 | 72 | 539 | 3 | 120 | 115 | 506 |
+| 90d | 2026-09-11 | 86 | 618 | 3 | 120 | 115 | 626 |
+| last180d | 2026-06-13 | 86 | 618 | 3 | 120 | 115 | 626 |
+| 360d | 2025-12-15 | 86 | 618 | 3 | 120 | 115 | 626 |
+| last720d | 2024-12-20 | 86 | 618 | 3 | 120 | 115 | 626 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [datarig-v0.48.1-aarch64-apple-darwin.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-apple-darwin.tar.gz) | 12.1 MiB | `native/darwin/arm64` |
-| [datarig-v0.48.1-aarch64-apple-darwin.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
-| [datarig-v0.48.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-unknown-linux-gnu.tar.gz) | 13.5 MiB | `native/linux/arm64/glibc` |
-| [datarig-v0.48.1-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-unknown-linux-gnu.tar.gz.sha256) | 115 B | `native/linux/arm64/glibc` |
-| [datarig-v0.48.1-x86_64-apple-darwin.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-apple-darwin.tar.gz) | 13.1 MiB | `native/darwin/x64` |
-| [datarig-v0.48.1-x86_64-apple-darwin.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
-| [datarig-v0.48.1-x86_64-pc-windows-msvc.zip](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-pc-windows-msvc.zip) | 13.7 MiB | `native/win/x64` |
-| [datarig-v0.48.1-x86_64-pc-windows-msvc.zip.sha256](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-pc-windows-msvc.zip.sha256) | 109 B | `native/win/x64` |
-| [datarig-v0.48.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-unknown-linux-gnu.tar.gz) | 14.5 MiB | `native/linux/x64/glibc` |
-| [datarig-v0.48.1-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/DokaDev/datarig/releases/download/v0.48.1/SHA256SUMS) | 557 B | `other` |
+| [datarig-v0.50.0-aarch64-apple-darwin.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-aarch64-apple-darwin.tar.gz) | 12.4 MiB | `native/darwin/arm64` |
+| [datarig-v0.50.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
+| [datarig-v0.50.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-aarch64-unknown-linux-gnu.tar.gz) | 13.8 MiB | `native/linux/arm64/glibc` |
+| [datarig-v0.50.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 115 B | `native/linux/arm64/glibc` |
+| [datarig-v0.50.0-x86_64-apple-darwin.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-apple-darwin.tar.gz) | 13.4 MiB | `native/darwin/x64` |
+| [datarig-v0.50.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
+| [datarig-v0.50.0-x86_64-pc-windows-msvc.zip](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-pc-windows-msvc.zip) | 14.0 MiB | `native/win/x64` |
+| [datarig-v0.50.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-pc-windows-msvc.zip.sha256) | 109 B | `native/win/x64` |
+| [datarig-v0.50.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-unknown-linux-gnu.tar.gz) | 14.8 MiB | `native/linux/x64/glibc` |
+| [datarig-v0.50.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/DokaDev/datarig/releases/download/v0.50.0/datarig-v0.50.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 114 B | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/DokaDev/datarig/releases/download/v0.50.0/SHA256SUMS) | 557 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for datarig lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:25:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:23Z._
