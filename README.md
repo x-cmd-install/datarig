@@ -38,7 +38,7 @@ Total: **468,541** lines of code across **1527** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 185 · **Forks**: 11 · **Open issues**: 256 · **Contributors**: 4
+- **Stars**: 188 · **Forks**: 11 · **Open issues**: 256 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **468,541** lines of code across **1527** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 26 | 299 | 2 | 113 | 98 | 237 |
-| last60d | 2026-10-15 | 58 | 515 | 2 | 136 | 120 | 484 |
-| 90d | 2026-09-15 | 90 | 641 | 2 | 136 | 120 | 650 |
-| last180d | 2026-06-17 | 90 | 641 | 2 | 136 | 120 | 650 |
-| 360d | 2025-12-19 | 90 | 641 | 2 | 136 | 120 | 650 |
-| last720d | 2024-12-24 | 90 | 641 | 2 | 136 | 120 | 650 |
+| 30d | 2026-11-15 | 26 | 285 | 2 | 113 | 98 | 237 |
+| last60d | 2026-10-16 | 57 | 511 | 2 | 136 | 120 | 484 |
+| 90d | 2026-09-16 | 90 | 641 | 2 | 136 | 120 | 650 |
+| last180d | 2026-06-18 | 90 | 641 | 2 | 136 | 120 | 650 |
+| 360d | 2025-12-20 | 90 | 641 | 2 | 136 | 120 | 650 |
+| last720d | 2024-12-25 | 90 | 641 | 2 | 136 | 120 | 650 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for datarig lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:22:16Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:54:53Z._
