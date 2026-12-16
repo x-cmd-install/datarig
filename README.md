@@ -14,11 +14,11 @@ x install datarig
 
 ## Code insight
 
-Total: **468,541** lines of code across **1527** files in the top 5 languages.
+Total: **468,685** lines of code across **1527** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 439,531 | 18,007 | 32,210 | 1194 |
+| Rust | 439,675 | 18,028 | 32,220 | 1194 |
 | Json | 17,094 | 0 | 0 | 232 |
 | Toml | 9,698 | 555 | 360 | 78 |
 | Sql | 703 | 93 | 81 | 13 |
@@ -33,27 +33,27 @@ Total: **468,541** lines of code across **1527** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.53.0` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-16
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 188 · **Forks**: 11 · **Open issues**: 256 · **Contributors**: 4
+- **Stars**: 189 · **Forks**: 11 · **Open issues**: 259 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 641 · **Open PRs**: 2 · **Closed issues**: 136 · **Open issues**: 120 · **Commits**: 650
+- **Releases**: 90 · **Merged PRs**: 645 · **Open PRs**: 2 · **Closed issues**: 139 · **Open issues**: 120 · **Commits**: 656
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 26 | 285 | 2 | 113 | 98 | 237 |
-| last60d | 2026-10-16 | 57 | 511 | 2 | 136 | 120 | 484 |
-| 90d | 2026-09-16 | 90 | 641 | 2 | 136 | 120 | 650 |
-| last180d | 2026-06-18 | 90 | 641 | 2 | 136 | 120 | 650 |
-| 360d | 2025-12-20 | 90 | 641 | 2 | 136 | 120 | 650 |
-| last720d | 2024-12-25 | 90 | 641 | 2 | 136 | 120 | 650 |
+| 30d | 2026-11-16 | 26 | 274 | 2 | 112 | 96 | 243 |
+| last60d | 2026-10-17 | 55 | 515 | 2 | 139 | 120 | 490 |
+| 90d | 2026-09-17 | 90 | 645 | 2 | 139 | 120 | 656 |
+| last180d | 2026-06-19 | 90 | 645 | 2 | 139 | 120 | 656 |
+| 360d | 2025-12-21 | 90 | 645 | 2 | 139 | 120 | 656 |
+| last720d | 2024-12-26 | 90 | 645 | 2 | 139 | 120 | 656 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for datarig lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:54:53Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:14:21Z._
