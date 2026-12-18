@@ -2,15 +2,15 @@ about:
   description: "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default."
   license: Apache-2.0
   homepage: https://dokadev.github.io/datarig/
-  head: 130a118
+  head: d54ba3f
   archived: false
   latestVersion: "v0.53.1"
   latestRelease: "v0.53.1"
   latestPrerelease: "v0.1.0-rc.2"
-  collectedAt: 2026-12-18T02:51:07Z
+  collectedAt: 2026-12-18T06:27:16Z
 timeline:
   created: 2026-09-29
-  lastCommit: 2026-12-17
+  lastCommit: 2026-12-18
   lastVersion: 2026-12-17
   lastRelease: 2026-12-17
   lastPrerelease: 2026-09-30
@@ -20,10 +20,10 @@ popularity:
   fork: 11
   release: 91
   contributor: 4
-  pullRequest: 657
-  issue: 261
+  pullRequest: 664
+  issue: 263
 language:
-  Rust: 21462974
+  Rust: 21469205
   Python: 20361
   Shell: 17415
   D2: 6478
@@ -32,71 +32,71 @@ language:
   Handlebars: 961
   TSQL: 860
   Dockerfile: 724
-totalBytes: 21520299
+totalBytes: 21526530
 recent:
   last30d:
     since: 2026-11-18
     release: 24
-    mergedPR: 251
-    openPR: 3
-    closedIssue: 110
-    openIssue: 89
-    commit: 245
+    mergedPR: 253
+    openPR: 8
+    closedIssue: 111
+    openIssue: 90
+    commit: 247
   last60d:
     since: 2026-10-19
     release: 54
-    mergedPR: 497
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 492
+    mergedPR: 499
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 494
   last90d:
     since: 2026-09-19
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last180d:
     since: 2026-06-21
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last360d:
     since: 2025-12-23
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last720d:
     since: 2024-12-28
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
 total:
   release: 91
-  mergedPR: 647
-  openPR: 3
-  closedIssue: 143
-  openIssue: 118
-  commit: 658
+  mergedPR: 649
+  openPR: 8
+  closedIssue: 144
+  openIssue: 119
+  commit: 660
 ---
 path: /home/runner/.x-repo/github.com/DokaDev/datarig
-collectedAt: 2026-12-18T02:51:14Z
+collectedAt: 2026-12-18T06:27:24Z
 loc:
   Rust:
-    code: 440431
-    comments: 18057
-    blanks: 32252
+    code: 440544
+    comments: 18065
+    blanks: 32257
     files: 1194
   Json:
     code: 17094
@@ -150,19 +150,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 10920
+    comments: 10925
     blanks: 2443
-    files: 55
+    files: 57
   Text:
     code: 0
     comments: 18041
     blanks: 125
     files: 221
 total:
-  code: 470098
-  comments: 100901
-  blanks: 37793
-  files: 1858
+  code: 470211
+  comments: 100921
+  blanks: 37798
+  files: 1860
 ---
 
 ---

@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 15641486,
       "digest": "sha256:05cf59f51ac8cfbba33da4d3becf16930cbab588f46019bf7bd037ae69f40501",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-17T22:54:35Z",
       "updated_at": "2026-12-17T22:54:36Z",
       "browser_download_url": "https://github.com/DokaDev/datarig/releases/download/v0.53.1/datarig-v0.53.1-x86_64-unknown-linux-gnu.tar.gz"

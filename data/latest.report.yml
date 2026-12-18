@@ -2,15 +2,15 @@ about:
   description: "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default."
   license: Apache-2.0
   homepage: https://dokadev.github.io/datarig/
-  head: 130a118
+  head: d54ba3f
   archived: false
   latestVersion: "v0.53.1"
   latestRelease: "v0.53.1"
   latestPrerelease: "v0.1.0-rc.2"
-  collectedAt: 2026-12-18T02:51:07Z
+  collectedAt: 2026-12-18T06:27:16Z
 timeline:
   created: 2026-09-29
-  lastCommit: 2026-12-17
+  lastCommit: 2026-12-18
   lastVersion: 2026-12-17
   lastRelease: 2026-12-17
   lastPrerelease: 2026-09-30
@@ -20,10 +20,10 @@ popularity:
   fork: 11
   release: 91
   contributor: 4
-  pullRequest: 657
-  issue: 261
+  pullRequest: 664
+  issue: 263
 language:
-  Rust: 21462974
+  Rust: 21469205
   Python: 20361
   Shell: 17415
   D2: 6478
@@ -32,71 +32,71 @@ language:
   Handlebars: 961
   TSQL: 860
   Dockerfile: 724
-totalBytes: 21520299
+totalBytes: 21526530
 recent:
   last30d:
     since: 2026-11-18
     release: 24
-    mergedPR: 251
-    openPR: 3
-    closedIssue: 110
-    openIssue: 89
-    commit: 245
+    mergedPR: 253
+    openPR: 8
+    closedIssue: 111
+    openIssue: 90
+    commit: 247
   last60d:
     since: 2026-10-19
     release: 54
-    mergedPR: 497
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 492
+    mergedPR: 499
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 494
   last90d:
     since: 2026-09-19
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last180d:
     since: 2026-06-21
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last360d:
     since: 2025-12-23
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
   last720d:
     since: 2024-12-28
     release: 91
-    mergedPR: 647
-    openPR: 3
-    closedIssue: 143
-    openIssue: 118
-    commit: 658
+    mergedPR: 649
+    openPR: 8
+    closedIssue: 144
+    openIssue: 119
+    commit: 660
 total:
   release: 91
-  mergedPR: 647
-  openPR: 3
-  closedIssue: 143
-  openIssue: 118
-  commit: 658
+  mergedPR: 649
+  openPR: 8
+  closedIssue: 144
+  openIssue: 119
+  commit: 660
 ---
 path: /home/runner/.x-repo/github.com/DokaDev/datarig
-collectedAt: 2026-12-18T02:51:14Z
+collectedAt: 2026-12-18T06:27:24Z
 loc:
   Rust:
-    code: 440431
-    comments: 18057
-    blanks: 32252
+    code: 440544
+    comments: 18065
+    blanks: 32257
     files: 1194
   Json:
     code: 17094
@@ -150,20 +150,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 10920
+    comments: 10925
     blanks: 2443
-    files: 55
+    files: 57
   Text:
     code: 0
     comments: 18041
     blanks: 125
     files: 221
 total:
-  code: 470098
-  comments: 100901
-  blanks: 37793
-  files: 1858
+  code: 470211
+  comments: 100921
+  blanks: 37798
+  files: 1860
 ---
 
 ---
-{"id":487140704,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4dCS1g","tag_name":"v0.53.1","target_commitish":"main","name":"v0.53.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T22:34:30Z","updated_at":"2026-12-18T01:13:39Z","published_at":"2026-12-17T22:54:37Z","assets":[{"id":898240262,"node_id":"RA_kwDOUy-3As41ig8G","name":"datarig-v0.53.1-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":13132278,"digest":"sha256:865e7a5873398fd04c139a020d6c34ceec01d528d4008f48a1aab5e2acaddfb0","download_count":7,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240263,"node_id":"RA_kwDOUy-3As41ig8H","name":"datarig-v0.53.1-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:d969cd1bd115e1929b4077a10b25373225704a94dedd0cacf84790c40afb9fc8","download_count":1,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"},{"id":898240261,"node_id":"RA_kwDOUy-3As41ig8F","name":"datarig-v0.53.1-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14608128,"digest":"sha256:5e6e3ec9fb1f00b1a3b11683324d6a6e7ca911dbfcfdae5a6bda9de436f7abe6","download_count":4,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240265,"node_id":"RA_kwDOUy-3As41ig8J","name":"datarig-v0.53.1-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:d98113816a26e53a767aa273d1c0384dba6d403f455aa6ffd09a0e5cda22d7e6","download_count":1,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"},{"id":898240318,"node_id":"RA_kwDOUy-3As41ig8-","name":"datarig-v0.53.1-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14151870,"digest":"sha256:d3703cc5b5ca8d1061e64b96b0cdaeb87ef0de3c0d16ef3df45893ee4dca87e8","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240323,"node_id":"RA_kwDOUy-3As41ig9D","name":"datarig-v0.53.1-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:15d617361341aedcf76d7f060830d04a68555c7bed25e8c9f9e1ef9bb8d4b317","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240328,"node_id":"RA_kwDOUy-3As41ig9I","name":"datarig-v0.53.1-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":14789759,"digest":"sha256:2e04912587719e295650d71e14a7c8c2730ba4be08f86fe474760475cbd8921a","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:36Z"},{"id":898240381,"node_id":"RA_kwDOUy-3As41ig99","name":"datarig-v0.53.1-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:64b6ee362fa08647fee23455acd130d59f7a462362eaf361023477189482f2e1","download_count":1,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240383,"node_id":"RA_kwDOUy-3As41ig9_","name":"datarig-v0.53.1-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15641486,"digest":"sha256:05cf59f51ac8cfbba33da4d3becf16930cbab588f46019bf7bd037ae69f40501","download_count":5,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:36Z"},{"id":898240387,"node_id":"RA_kwDOUy-3As41ig-D","name":"datarig-v0.53.1-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:858d4a5067570d80f80697a8ca6622b8dd794a7feb0361580f9ef373cd9561ae","download_count":1,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240267,"node_id":"RA_kwDOUy-3As41ig8L","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:9512bca23c201bd77b1e2c6b2d16608ca6ec4bc8f693a2c1103a013beb3a7c5d","download_count":2,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"}],"body":"On MySQL and MariaDB the check before a run follows more of a session's settings; the results grid underlines only keys, `:session` names MariaDB, and `g r` on PostgreSQL handles keys across deterministic collations. Thanks to @fsmw for following keys across deterministic collations on PostgreSQL in #921, the MariaDB name in `:session` in #959 and a steadier SQLite test in #960.\n\n### Fixed\n\n- On MySQL and MariaDB, the check before a run follows more of the session's settings: when a\n  session's settings keep datarig from reading statements reliably, every statement asks for a\n  confirmation, the text runs as one statement, and datarig sends no text it cannot send\n  reliably for that session. A run stops right after a statement that changes those settings\n  so; run the rest on its own.\n- On PostgreSQL, `g r` can now show the rows that reference a key when its columns use different deterministic collations.\n- `:session` now names MariaDB on a MariaDB profile or session instead of showing MySQL.\n- The results grid underlines the cursor's value only where it is a key `K` peeks through: a foreign key's value, or a column of the key other rows reference. A plain value of a row other rows reference (a timestamp, a name) is no longer underlined as a link; `K` still peeks from it and the hint line still offers it.\n\nThis release fixes a security issue of low severity: see [GHSA-f38g-hfpx-558v](https://github.com/DokaDev/datarig/security/advisories/GHSA-f38g-hfpx-558v) for who is affected.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* fix(postgres): follow a key back between two deterministic collations by @fsmw in https://github.com/DokaDev/datarig/pull/921\n* fix(tui): name MariaDB in the session view by @fsmw in https://github.com/DokaDev/datarig/pull/959\n* test(tui): wait for the SQLite catalogue before the plan snapshot by @fsmw in https://github.com/DokaDev/datarig/pull/960\n* fix(tui): underline only key values in the grid by @DokaDev in https://github.com/DokaDev/datarig/pull/964\n* fix(mysql): follow more session settings in the run check by @DokaDev in https://github.com/DokaDev/datarig/pull/966\n* chore(release): 0.53.1 by @DokaDev in https://github.com/DokaDev/datarig/pull/967\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.53.0...v0.53.1\n","mentions_count":2}
+{"id":487140704,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4dCS1g","tag_name":"v0.53.1","target_commitish":"main","name":"v0.53.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T22:34:30Z","updated_at":"2026-12-18T01:13:39Z","published_at":"2026-12-17T22:54:37Z","assets":[{"id":898240262,"node_id":"RA_kwDOUy-3As41ig8G","name":"datarig-v0.53.1-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":13132278,"digest":"sha256:865e7a5873398fd04c139a020d6c34ceec01d528d4008f48a1aab5e2acaddfb0","download_count":7,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240263,"node_id":"RA_kwDOUy-3As41ig8H","name":"datarig-v0.53.1-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:d969cd1bd115e1929b4077a10b25373225704a94dedd0cacf84790c40afb9fc8","download_count":1,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"},{"id":898240261,"node_id":"RA_kwDOUy-3As41ig8F","name":"datarig-v0.53.1-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14608128,"digest":"sha256:5e6e3ec9fb1f00b1a3b11683324d6a6e7ca911dbfcfdae5a6bda9de436f7abe6","download_count":4,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240265,"node_id":"RA_kwDOUy-3As41ig8J","name":"datarig-v0.53.1-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:d98113816a26e53a767aa273d1c0384dba6d403f455aa6ffd09a0e5cda22d7e6","download_count":1,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"},{"id":898240318,"node_id":"RA_kwDOUy-3As41ig8-","name":"datarig-v0.53.1-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14151870,"digest":"sha256:d3703cc5b5ca8d1061e64b96b0cdaeb87ef0de3c0d16ef3df45893ee4dca87e8","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240323,"node_id":"RA_kwDOUy-3As41ig9D","name":"datarig-v0.53.1-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:15d617361341aedcf76d7f060830d04a68555c7bed25e8c9f9e1ef9bb8d4b317","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240328,"node_id":"RA_kwDOUy-3As41ig9I","name":"datarig-v0.53.1-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":14789759,"digest":"sha256:2e04912587719e295650d71e14a7c8c2730ba4be08f86fe474760475cbd8921a","download_count":1,"created_at":"2026-12-17T22:54:34Z","updated_at":"2026-12-17T22:54:36Z"},{"id":898240381,"node_id":"RA_kwDOUy-3As41ig99","name":"datarig-v0.53.1-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:64b6ee362fa08647fee23455acd130d59f7a462362eaf361023477189482f2e1","download_count":1,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240383,"node_id":"RA_kwDOUy-3As41ig9_","name":"datarig-v0.53.1-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15641486,"digest":"sha256:05cf59f51ac8cfbba33da4d3becf16930cbab588f46019bf7bd037ae69f40501","download_count":8,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:36Z"},{"id":898240387,"node_id":"RA_kwDOUy-3As41ig-D","name":"datarig-v0.53.1-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:858d4a5067570d80f80697a8ca6622b8dd794a7feb0361580f9ef373cd9561ae","download_count":1,"created_at":"2026-12-17T22:54:35Z","updated_at":"2026-12-17T22:54:35Z"},{"id":898240267,"node_id":"RA_kwDOUy-3As41ig8L","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:9512bca23c201bd77b1e2c6b2d16608ca6ec4bc8f693a2c1103a013beb3a7c5d","download_count":2,"created_at":"2026-12-17T22:54:33Z","updated_at":"2026-12-17T22:54:34Z"}],"body":"On MySQL and MariaDB the check before a run follows more of a session's settings; the results grid underlines only keys, `:session` names MariaDB, and `g r` on PostgreSQL handles keys across deterministic collations. Thanks to @fsmw for following keys across deterministic collations on PostgreSQL in #921, the MariaDB name in `:session` in #959 and a steadier SQLite test in #960.\n\n### Fixed\n\n- On MySQL and MariaDB, the check before a run follows more of the session's settings: when a\n  session's settings keep datarig from reading statements reliably, every statement asks for a\n  confirmation, the text runs as one statement, and datarig sends no text it cannot send\n  reliably for that session. A run stops right after a statement that changes those settings\n  so; run the rest on its own.\n- On PostgreSQL, `g r` can now show the rows that reference a key when its columns use different deterministic collations.\n- `:session` now names MariaDB on a MariaDB profile or session instead of showing MySQL.\n- The results grid underlines the cursor's value only where it is a key `K` peeks through: a foreign key's value, or a column of the key other rows reference. A plain value of a row other rows reference (a timestamp, a name) is no longer underlined as a link; `K` still peeks from it and the hint line still offers it.\n\nThis release fixes a security issue of low severity: see [GHSA-f38g-hfpx-558v](https://github.com/DokaDev/datarig/security/advisories/GHSA-f38g-hfpx-558v) for who is affected.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* fix(postgres): follow a key back between two deterministic collations by @fsmw in https://github.com/DokaDev/datarig/pull/921\n* fix(tui): name MariaDB in the session view by @fsmw in https://github.com/DokaDev/datarig/pull/959\n* test(tui): wait for the SQLite catalogue before the plan snapshot by @fsmw in https://github.com/DokaDev/datarig/pull/960\n* fix(tui): underline only key values in the grid by @DokaDev in https://github.com/DokaDev/datarig/pull/964\n* fix(mysql): follow more session settings in the run check by @DokaDev in https://github.com/DokaDev/datarig/pull/966\n* chore(release): 0.53.1 by @DokaDev in https://github.com/DokaDev/datarig/pull/967\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.53.0...v0.53.1\n","mentions_count":2}
