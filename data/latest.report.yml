@@ -2,28 +2,28 @@ about:
   description: "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default."
   license: Apache-2.0
   homepage: https://dokadev.github.io/datarig/
-  head: 818ab8f
+  head: b904165
   archived: false
-  latestVersion: "v0.63.0"
-  latestRelease: "v0.63.0"
+  latestVersion: "v0.64.1"
+  latestRelease: "v0.64.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T07:09:35Z
+  collectedAt: 2026-12-26T07:02:54Z
 timeline:
   created: 2026-09-29
-  lastCommit: 2026-12-25
-  lastVersion: 2026-12-25
-  lastRelease: 2026-12-25
+  lastCommit: 2026-12-26
+  lastVersion: 2026-12-26
+  lastRelease: 2026-12-26
   lastPrerelease: 
 popularity:
   star: 193
   watcher: 1
   fork: 12
-  release: 105
+  release: 107
   contributor: 5
-  pullRequest: 789
-  issue: 328
+  pullRequest: 816
+  issue: 343
 language:
-  Rust: 23924254
+  Rust: 24163090
   Python: 20361
   Shell: 17415
   D2: 6478
@@ -32,79 +32,79 @@ language:
   Handlebars: 961
   TSQL: 860
   Dockerfile: 724
-totalBytes: 23981579
+totalBytes: 24220415
 recent:
   last30d:
-    since: 2026-11-25
-    release: 33
-    mergedPR: 328
-    openPR: 1
-    closedIssue: 165
-    openIssue: 82
-    commit: 334
+    since: 2026-11-26
+    release: 35
+    mergedPR: 345
+    openPR: 6
+    closedIssue: 168
+    openIssue: 88
+    commit: 357
   last60d:
-    since: 2026-10-26
-    release: 66
-    mergedPR: 612
-    openPR: 2
-    closedIssue: 222
-    openIssue: 106
-    commit: 613
+    since: 2026-10-27
+    release: 65
+    mergedPR: 634
+    openPR: 7
+    closedIssue: 230
+    openIssue: 113
+    commit: 636
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 100
-    mergedPR: 779
-    openPR: 2
-    closedIssue: 222
-    openIssue: 106
-    commit: 798
+    mergedPR: 801
+    openPR: 7
+    closedIssue: 230
+    openIssue: 113
+    commit: 821
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 100
-    mergedPR: 779
-    openPR: 2
-    closedIssue: 222
-    openIssue: 106
-    commit: 798
+    mergedPR: 801
+    openPR: 7
+    closedIssue: 230
+    openIssue: 113
+    commit: 821
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 100
-    mergedPR: 779
-    openPR: 2
-    closedIssue: 222
-    openIssue: 106
-    commit: 798
+    mergedPR: 801
+    openPR: 7
+    closedIssue: 230
+    openIssue: 113
+    commit: 821
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 100
-    mergedPR: 779
-    openPR: 2
-    closedIssue: 222
-    openIssue: 106
-    commit: 798
+    mergedPR: 801
+    openPR: 7
+    closedIssue: 230
+    openIssue: 113
+    commit: 821
 total:
-  release: 105
-  mergedPR: 779
-  openPR: 2
-  closedIssue: 222
-  openIssue: 106
-  commit: 798
+  release: 107
+  mergedPR: 801
+  openPR: 7
+  closedIssue: 230
+  openIssue: 113
+  commit: 821
 ---
 path: /home/runner/.x-repo/github.com/DokaDev/datarig
-collectedAt: 2026-12-25T07:09:43Z
+collectedAt: 2026-12-26T07:03:04Z
 loc:
   Rust:
-    code: 484629
-    comments: 19441
-    blanks: 35099
-    files: 1269
+    code: 488549
+    comments: 19586
+    blanks: 35345
+    files: 1278
   Json:
     code: 17094
     comments: 0
     blanks: 0
     files: 232
   Toml:
-    code: 10776
+    code: 10826
     comments: 559
     blanks: 362
     files: 80
@@ -150,20 +150,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 12189
-    blanks: 2693
-    files: 58
+    comments: 12364
+    blanks: 2737
+    files: 65
   Text:
     code: 0
     comments: 18059
     blanks: 125
     files: 221
 total:
-  code: 515372
-  comments: 108544
-  blanks: 40947
-  files: 1938
+  code: 519342
+  comments: 109361
+  blanks: 41247
+  files: 1954
 ---
 
 ---
-{"id":496809572,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4dnLZk","tag_name":"v0.63.0","target_commitish":"main","name":"v0.63.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T01:22:26Z","updated_at":"2026-12-25T01:40:01Z","published_at":"2026-12-25T01:40:01Z","assets":[{"id":937842003,"node_id":"RA_kwDOUy-3As435lVT","name":"datarig-v0.63.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14030670,"digest":"sha256:23aab807a2c73d64c75a63e71e37e5c903e7a12cb8708260dc9c50f6764272ed","download_count":3,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:40:00Z"},{"id":937842004,"node_id":"RA_kwDOUy-3As435lVU","name":"datarig-v0.63.0-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:2e525ac66b5ec4fdbf429c1d5385965787b563f7586d7fb85d2bc418968c80b4","download_count":1,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:39:45Z"},{"id":937842009,"node_id":"RA_kwDOUy-3As435lVZ","name":"datarig-v0.63.0-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15536731,"digest":"sha256:efca3e905c33291dc376121310abc2fc5c359f0fcd77eacad93e6743fe9ec48f","download_count":3,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:39:55Z"},{"id":937842000,"node_id":"RA_kwDOUy-3As435lVQ","name":"datarig-v0.63.0-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:c770e4916e846334d7a5110976d6cf7fb5364bdd947be1f9dd96727d474b7a23","download_count":1,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:39:45Z"},{"id":937842045,"node_id":"RA_kwDOUy-3As435lV9","name":"datarig-v0.63.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15091735,"digest":"sha256:313da215ae1029a0b1d438a597e21a9e9be3f7afe1baaaa5c2263ce3f002faf6","download_count":2,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:39:47Z"},{"id":937842062,"node_id":"RA_kwDOUy-3As435lWO","name":"datarig-v0.63.0-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:7327faea1e4d1daac39e4de1682418c896ff6fc7aed2905c992c174d8359fdb0","download_count":1,"created_at":"2026-12-25T01:39:46Z","updated_at":"2026-12-25T01:39:46Z"},{"id":937842064,"node_id":"RA_kwDOUy-3As435lWQ","name":"datarig-v0.63.0-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":15820310,"digest":"sha256:9b0fde46767d4ff8acd41ffa3155ca0aefefc2eaa8c19920b0e319951154783c","download_count":1,"created_at":"2026-12-25T01:39:46Z","updated_at":"2026-12-25T01:40:00Z"},{"id":937842099,"node_id":"RA_kwDOUy-3As435lWz","name":"datarig-v0.63.0-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:b2fd55b38cc02868116b23289b530385503154f363c6f0a96784a24f11792209","download_count":1,"created_at":"2026-12-25T01:39:46Z","updated_at":"2026-12-25T01:39:46Z"},{"id":937842131,"node_id":"RA_kwDOUy-3As435lXT","name":"datarig-v0.63.0-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16625674,"digest":"sha256:6af7199b5c10ec3c70dbc94978a0a2c7f6e4c6a15f1cec2cf6de9e3bc73f2f8e","download_count":4,"created_at":"2026-12-25T01:39:47Z","updated_at":"2026-12-25T01:40:00Z"},{"id":937842174,"node_id":"RA_kwDOUy-3As435lX-","name":"datarig-v0.63.0-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:cccebb6809fdbeba6f9c4945bdc6eb9e64e8266aca2443f96d07295b569453f3","download_count":1,"created_at":"2026-12-25T01:39:48Z","updated_at":"2026-12-25T01:39:48Z"},{"id":937842007,"node_id":"RA_kwDOUy-3As435lVX","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:9542a073f2b4d690a256eb856f4ec52a724630c8504c4d2384e8c4921c778459","download_count":2,"created_at":"2026-12-25T01:39:45Z","updated_at":"2026-12-25T01:39:45Z"}],"body":"An import can now skip the rows whose key is in the table already. This version also fixes what datarig shows of MariaDB tables to users with few privileges, and imports into compressed columns and PostgreSQL arrays of times.\n\n- **Skip rows that are there.** Until now an import stopped at the first key that was taken, with no row kept. That is still the default. To skip such rows, choose one of the table's unique keys at \"If a key is there already\", below the columns. The check then says how many rows go in, how many are skipped and by which key, before anything is written. See [Import a file](https://dokadev.github.io/datarig/guide/import.html).\n- **Only the key is compared.** The other columns of a skipped row are neither compared nor changed, also when the file has other values for them. An import does not update rows.\n- **When it is not certain, no row is kept.** The keys are looked up again while the rows go in, and if one was added or removed since the check, the import stops. A row that another unique key of the table refuses stops it too.\n- **When you cannot choose a key.** The dialog says why, for example when the table has a trigger for `INSERT`, which may change the keys, or when the file does not fill the whole key.\n- **MariaDB, users of one table.** A user with privileges on a table alone, not on its database, now sees its foreign keys and check constraints in the explorer, and its JSON columns as JSON in the table tab. They were missing, as if the table had none.\n- **MariaDB, compressed columns.** An import fills columns made with `COMPRESSED`, and dates and times in MariaDB's older format. It left them out before, so a table that needs a value in one could not be imported into.\n- **PostgreSQL, arrays and ranges of times.** An exported `timestamptz[]` or `tstzrange` column can be imported again when the session has another time zone than your computer. The import refused the file before, because it took the same instants at another offset for changed values.\n\nTwo limits of skipping: a row that somebody deletes after the second look at its key stays skipped, and a MySQL or MariaDB server that writes its binary log with `binlog_format=STATEMENT` refuses such an import, with no row kept.\n\n### Added\n\n- An import can skip the rows whose key is in the table already, instead of stopping at the first one:\n  choose the key at **If a key is there already**, below the columns. The review says how many rows go in\n  and how many are skipped before anything is written. Only the key is compared: the other columns of a\n  skipped row are neither compared nor changed. The keys are looked up again as the rows go in, and if any\n  of them has changed by then, no row is kept.\n\n### Fixed\n\n- MariaDB: a column made with `COMPRESSED` can be filled by an import, and a cell of one says at\n  once that a value is too long. The type was not recognised, so an import left the column out and\n  the cell left the check to the server. The same goes for dates and times kept in MariaDB's older\n  format, which the server shows as `datetime /* mariadb-5.3 */`: an import fills them too.\n- MariaDB: a user with privileges on a table alone, not on its database, sees the table's foreign\n  keys and check constraints in the explorer, and its JSON columns as JSON in the table tab. They\n  were missing, as if the table had none. An import into a table that refers to itself could take\n  it for one that does not when it looked for a refused row.\n- MySQL and MariaDB: for a user of single columns of a table, the explorer says that the foreign\n  keys are not known when some are not listed; on MariaDB the check constraints too.\n- PostgreSQL: an exported `timestamptz[]` or `tstzrange` column goes back into a table when the session\n  has another time zone than this computer, whose offsets the export has. The import took the same\n  instants at another offset for changed values, and was refused.\n- The structure of a SQLite table names an index's collation wherever it is not the column's own. An\n  index with `COLLATE BINARY` on a `NOCASE` column takes both `a` and `A`, and nothing said so before.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* fix(mariadb): read the constraints the catalogue hides from a user of one table by @DokaDev in https://github.com/DokaDev/datarig/pull/1162\n* feat(import): ask which keys are in the table already by @DokaDev in https://github.com/DokaDev/datarig/pull/1163\n* fix(mariadb): check a compressed column by its type by @DokaDev in https://github.com/DokaDev/datarig/pull/1165\n* feat(import): ask for the keys at the check and again in the import by @DokaDev in https://github.com/DokaDev/datarig/pull/1164\n* fix(import): compare timestamps in arrays and ranges as instants by @DokaDev in https://github.com/DokaDev/datarig/pull/1167\n* feat(import): leave out the rows whose key is there by @DokaDev in https://github.com/DokaDev/datarig/pull/1166\n* feat(import): choose the key by which rows that are there are skipped by @DokaDev in https://github.com/DokaDev/datarig/pull/1169\n* chore(release): 0.63.0 by @DokaDev in https://github.com/DokaDev/datarig/pull/1172\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.62.1...v0.63.0","mentions_count":1}
+{"id":497916987,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4drZw7","tag_name":"v0.64.1","target_commitish":"main","name":"v0.64.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-26T01:09:49Z","updated_at":"2026-12-26T01:30:59Z","published_at":"2026-12-26T01:30:59Z","assets":[{"id":943787547,"node_id":"RA_kwDOUy-3As44QQ4b","name":"datarig-v0.64.1-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14068703,"digest":"sha256:2ec9788bd5d52ebd9e3802dc257a8871c729fdcc4e9a58b30c6f9fa47aa4952b","download_count":3,"created_at":"2026-12-26T01:30:46Z","updated_at":"2026-12-26T01:30:59Z"},{"id":943787546,"node_id":"RA_kwDOUy-3As44QQ4a","name":"datarig-v0.64.1-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:ff33a7f3ba0e9eb360322a4c24651d92e9ecc8bc89c06544295b4a560fc8cc69","download_count":1,"created_at":"2026-12-26T01:30:46Z","updated_at":"2026-12-26T01:30:46Z"},{"id":943787545,"node_id":"RA_kwDOUy-3As44QQ4Z","name":"datarig-v0.64.1-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15575188,"digest":"sha256:b3f8b54401feb3f2022f974f64fc77bf26ed78ff6dadcebd7bdcb81383ee0eab","download_count":2,"created_at":"2026-12-26T01:30:46Z","updated_at":"2026-12-26T01:30:47Z"},{"id":943787550,"node_id":"RA_kwDOUy-3As44QQ4e","name":"datarig-v0.64.1-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:b47cb2e6e420fd0046c60df1bc22796286a63ee7e42f2b4449af21cbf6e6e767","download_count":1,"created_at":"2026-12-26T01:30:46Z","updated_at":"2026-12-26T01:30:46Z"},{"id":943787608,"node_id":"RA_kwDOUy-3As44QQ5Y","name":"datarig-v0.64.1-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":15133756,"digest":"sha256:410b567ec67bd14a05485041709bdc03e013c09036cb21937821008a376728fb","download_count":1,"created_at":"2026-12-26T01:30:47Z","updated_at":"2026-12-26T01:30:48Z"},{"id":943787613,"node_id":"RA_kwDOUy-3As44QQ5d","name":"datarig-v0.64.1-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:cea0979d03f7b93b105c77eef1bf00d604a588f0b831b8da4a52569ba0255670","download_count":1,"created_at":"2026-12-26T01:30:47Z","updated_at":"2026-12-26T01:30:47Z"},{"id":943787611,"node_id":"RA_kwDOUy-3As44QQ5b","name":"datarig-v0.64.1-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":15865399,"digest":"sha256:7ef42bf0735b675693532891f8da990a6bd1fe034dacca9d88dddfa4b61b1f61","download_count":1,"created_at":"2026-12-26T01:30:47Z","updated_at":"2026-12-26T01:30:48Z"},{"id":943787680,"node_id":"RA_kwDOUy-3As44QQ6g","name":"datarig-v0.64.1-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:7fa6a434c08d88b2fb694528df263129d5af19271b63e3210e6cba8eb1385f3c","download_count":1,"created_at":"2026-12-26T01:30:47Z","updated_at":"2026-12-26T01:30:48Z"},{"id":943787713,"node_id":"RA_kwDOUy-3As44QQ7B","name":"datarig-v0.64.1-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16667011,"digest":"sha256:ca15cbcaeb5771b31875764f30fe5df920892b8910ee3a4229862e2b587b9514","download_count":4,"created_at":"2026-12-26T01:30:48Z","updated_at":"2026-12-26T01:30:49Z"},{"id":943787737,"node_id":"RA_kwDOUy-3As44QQ7Z","name":"datarig-v0.64.1-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:0aacd270958fa30b9c9a42b573c1c53991d918bdf3ddf4f840b8f631e3da0705","download_count":1,"created_at":"2026-12-26T01:30:48Z","updated_at":"2026-12-26T01:30:48Z"},{"id":943787543,"node_id":"RA_kwDOUy-3As44QQ4X","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:08855c8845a0d64e07e168b4d76eb13929b83e03650f999227622fbeebcae38c","download_count":2,"created_at":"2026-12-26T01:30:46Z","updated_at":"2026-12-26T01:30:46Z"}],"body":"When the connection is lost while a statement that writes is running, the server may commit it all the same. datarig did not say so until now. It also could not run `VACUUM` on a SQLite file.\n\n**After a lost connection, look at your data before you run a write again.** Otherwise the same rows may go in twice.\n\n**What the server does.** This is about a statement that ran outside a transaction when its connection was lost, for example in a network failure or as a tunnel closed:\n\n- **PostgreSQL, MySQL and MariaDB** run it to its end and commit it. The change may show in the table only some time after the connection was lost.\n- **SQL Server** stops it and rolls it back when it sees the connection end. But if it had committed already and only the answer was lost, the change is there.\n\n**Who may have met this.** Anyone who ran such a write with an earlier version, on one of these four databases. datarig said only that the connection was lost, so running the statement again looked like the right thing to do (0.64.0 already said more for PostgreSQL with `paging = \"hold\"`). SQLite has no connection that could be lost.\n\n**What to do about past cases.** If you remember a write that you ran again after a lost connection, look for its rows twice:\n\n- With an `INSERT`, look for rows that are the same in every column but a generated key or a time. For example: `SELECT customer_id, amount, count(*) FROM orders GROUP BY customer_id, amount HAVING count(*) > 1`. Rows can also be alike for a good reason, so check each pair before you delete one.\n- With an `UPDATE` that counts from the old value, such as `SET stock = stock - 1`, the change may have been made twice. The table alone does not show it: compare the value with what it should be.\n- A statement that a unique key refused the second time, or an `UPDATE` to a fixed value, did no harm.\n\n**What datarig says now.** For a statement that may write: \"Not known if it was committed, check the data\". In a run of several statements it names the one that was running; those before it are done, those after it did not run. A plain read says only that the connection was lost, as before. See [When the connection is lost](https://dokadev.github.io/datarig/guide/editor.html#when-the-connection-is-lost).\n\nInside an open transaction the server rolls everything back, unless the statement that ran commits by itself: a `COMMIT`, or DDL on MySQL and MariaDB. After an Apply in the grid whose result is not known, the status line now keeps saying so.\n\nAlso in this version:\n\n- **SQLite, VACUUM works.** It always failed with `authorization denied`, and the file was not changed. `ATTACH`, `DETACH` and `VACUUM INTO` are refused as before, so that a profile reaches its own file only.\n- **SQLite, a file left by a program that was killed.** When another program ended in the middle of a large transaction, datarig could not connect to its file. With a profile that may write it connects again now: SQLite rolls back what was unfinished, and datarig says so. A read-only profile leaves the file alone and says what is wrong with it.\n\n### Fixed\n\n- When the connection is lost while a statement that may write runs, datarig says that it is not known\n  if it was committed, and to check the data. It said only that the connection was lost, though\n  PostgreSQL, MySQL and MariaDB run such a statement to its end and commit it: run again, it may put\n  the same rows in twice. **After a lost connection, look at your data before you run a write again.**\n- After an Apply whose result is not known because the connection was lost, the status bar keeps\n  saying so. It showed for a moment only, and then just the lost connection.\n- SQLite: a file that another program left with an unfinished transaction, as it was killed, can be\n  opened again with a profile that may write. Connecting failed with \"attempt to write a readonly\n  database\". SQLite rolls the transaction back, and the status line and Messages say so. A read-only\n  profile, Test, and a file or folder that may not be written say what is wrong instead.\n- SQLite: `VACUUM` works. It always failed with `authorization denied`, as SQLite builds the new file in\n  a temporary database of its own, and datarig refuses every `ATTACH`. Only that database is let\n  through, and only while `VACUUM` runs: `ATTACH`, `DETACH` and `VACUUM INTO` are refused as before.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* fix(sqlite): let VACUUM run by @DokaDev in https://github.com/DokaDev/datarig/pull/1193\n* fix(tui): say that a write is not known to be committed when its connection is lost by @DokaDev in https://github.com/DokaDev/datarig/pull/1192\n* fix(sqlite): open a file left with an unfinished transaction by @DokaDev in https://github.com/DokaDev/datarig/pull/1196\n* chore(release): 0.64.1 by @DokaDev in https://github.com/DokaDev/datarig/pull/1198\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.64.0...v0.64.1","mentions_count":1}
