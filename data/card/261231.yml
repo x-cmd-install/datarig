@@ -1,0 +1,168 @@
+about:
+  description: "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default."
+  license: Apache-2.0
+  homepage: https://dokadev.github.io/datarig/
+  head: 08ab740
+  archived: false
+  latestVersion: "v0.68.0"
+  latestRelease: "v0.68.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-31T07:43:00Z
+timeline:
+  created: 2026-09-29
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 194
+  watcher: 1
+  fork: 12
+  release: 113
+  contributor: 5
+  pullRequest: 896
+  issue: 403
+language:
+  Rust: 25630746
+  Python: 20361
+  Shell: 17415
+  D2: 6478
+  PLpgSQL: 5805
+  Mermaid: 4721
+  Handlebars: 961
+  TSQL: 860
+  Dockerfile: 724
+totalBytes: 25688071
+recent:
+  last30d:
+    since: 2026-12-01
+    release: 38
+    mergedPR: 372
+    openPR: 5
+    closedIssue: 184
+    openIssue: 81
+    commit: 363
+  last60d:
+    since: 2026-11-01
+    release: 64
+    mergedPR: 687
+    openPR: 6
+    closedIssue: 276
+    openIssue: 127
+    commit: 687
+  last90d:
+    since: 2026-10-02
+    release: 100
+    mergedPR: 857
+    openPR: 6
+    closedIssue: 276
+    openIssue: 127
+    commit: 865
+  last180d:
+    since: 2026-07-04
+    release: 100
+    mergedPR: 880
+    openPR: 6
+    closedIssue: 276
+    openIssue: 127
+    commit: 910
+  last360d:
+    since: 2026-01-05
+    release: 100
+    mergedPR: 880
+    openPR: 6
+    closedIssue: 276
+    openIssue: 127
+    commit: 910
+  last720d:
+    since: 2025-01-10
+    release: 100
+    mergedPR: 880
+    openPR: 6
+    closedIssue: 276
+    openIssue: 127
+    commit: 910
+total:
+  release: 113
+  mergedPR: 880
+  openPR: 6
+  closedIssue: 276
+  openIssue: 127
+  commit: 910
+---
+path: /home/runner/.x-repo/github.com/DokaDev/datarig
+collectedAt: 2026-12-31T07:43:06Z
+loc:
+  Rust:
+    code: 515596
+    comments: 20453
+    blanks: 37214
+    files: 1330
+  Json:
+    code: 17157
+    comments: 0
+    blanks: 0
+    files: 237
+  Toml:
+    code: 15063
+    comments: 615
+    blanks: 435
+    files: 99
+  Sql:
+    code: 703
+    comments: 93
+    blanks: 81
+    files: 13
+  Sh:
+    code: 528
+    comments: 135
+    blanks: 33
+    files: 10
+  Python:
+    code: 455
+    comments: 9
+    blanks: 50
+    files: 3
+  Yaml:
+    code: 426
+    comments: 41
+    blanks: 16
+    files: 3
+  Xml:
+    code: 46
+    comments: 0
+    blanks: 0
+    files: 46
+  Handlebars:
+    code: 34
+    comments: 0
+    blanks: 0
+    files: 1
+  Pan:
+    code: 15
+    comments: 4
+    blanks: 11
+    files: 1
+  Dockerfile:
+    code: 11
+    comments: 3
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 13100
+    blanks: 2890
+    files: 59
+  Text:
+    code: 0
+    comments: 18060
+    blanks: 125
+    files: 221
+total:
+  code: 550692
+  comments: 113630
+  blanks: 43417
+  files: 2024
+---
+
+---
