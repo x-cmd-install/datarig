@@ -2,28 +2,28 @@ about:
   description: "A terminal database client and SQL editor (TUI): browse, query, edit and monitor your databases. Keyboard-first, light, fast and safe by default."
   license: Apache-2.0
   homepage: https://dokadev.github.io/datarig/
-  head: d773d33
+  head: c5f7fda
   archived: false
   latestVersion: "v0.68.2"
   latestRelease: "v0.68.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:03:07Z
+  collectedAt: 2027-01-02T07:19:56Z
 timeline:
   created: 2026-09-29
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2027-01-01
   lastRelease: 2027-01-01
   lastPrerelease: 
 popularity:
-  star: 195
+  star: 209
   watcher: 1
   fork: 12
   release: 115
   contributor: 5
-  pullRequest: 911
-  issue: 415
+  pullRequest: 928
+  issue: 424
 language:
-  Rust: 25833213
+  Rust: 26274296
   Python: 20361
   Shell: 17415
   D2: 6478
@@ -32,79 +32,79 @@ language:
   Handlebars: 961
   TSQL: 860
   Dockerfile: 724
-totalBytes: 25890538
+totalBytes: 26331621
 recent:
   last30d:
-    since: 2026-12-02
-    release: 39
-    mergedPR: 374
-    openPR: 8
-    closedIssue: 180
-    openIssue: 85
-    commit: 377
+    since: 2026-12-03
+    release: 38
+    mergedPR: 370
+    openPR: 3
+    closedIssue: 159
+    openIssue: 79
+    commit: 399
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 66
-    mergedPR: 695
-    openPR: 9
-    closedIssue: 281
-    openIssue: 134
-    commit: 701
+    mergedPR: 704
+    openPR: 4
+    closedIssue: 282
+    openIssue: 142
+    commit: 723
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 100
-    mergedPR: 869
-    openPR: 9
-    closedIssue: 281
-    openIssue: 134
-    commit: 879
+    mergedPR: 882
+    openPR: 4
+    closedIssue: 282
+    openIssue: 142
+    commit: 901
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 892
-    openPR: 9
-    closedIssue: 281
-    openIssue: 134
-    commit: 924
+    mergedPR: 914
+    openPR: 4
+    closedIssue: 282
+    openIssue: 142
+    commit: 946
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 892
-    openPR: 9
-    closedIssue: 281
-    openIssue: 134
-    commit: 924
+    mergedPR: 914
+    openPR: 4
+    closedIssue: 282
+    openIssue: 142
+    commit: 946
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 892
-    openPR: 9
-    closedIssue: 281
-    openIssue: 134
-    commit: 924
+    mergedPR: 914
+    openPR: 4
+    closedIssue: 282
+    openIssue: 142
+    commit: 946
 total:
   release: 115
-  mergedPR: 892
-  openPR: 9
-  closedIssue: 281
-  openIssue: 134
-  commit: 924
+  mergedPR: 914
+  openPR: 4
+  closedIssue: 282
+  openIssue: 142
+  commit: 946
 ---
 path: /home/runner/.x-repo/github.com/DokaDev/datarig
-collectedAt: 2027-01-01T08:03:15Z
+collectedAt: 2027-01-02T07:20:11Z
 loc:
   Rust:
-    code: 519194
-    comments: 20539
-    blanks: 37364
-    files: 1331
+    code: 527035
+    comments: 20777
+    blanks: 37809
+    files: 1338
   Json:
     code: 17157
     comments: 0
     blanks: 0
     files: 237
   Toml:
-    code: 16327
+    code: 16455
     comments: 625
     blanks: 445
     files: 106
@@ -150,20 +150,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 13247
-    blanks: 2926
-    files: 59
+    comments: 13416
+    blanks: 2935
+    files: 84
   Text:
     code: 0
     comments: 18062
     blanks: 125
     files: 221
 total:
-  code: 555554
-  comments: 114179
-  blanks: 43613
-  files: 2032
+  code: 563523
+  comments: 115321
+  blanks: 44071
+  files: 2064
 ---
 
 ---
-{"id":506023113,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4eKUzJ","tag_name":"v0.68.2","target_commitish":"main","name":"v0.68.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T01:25:32Z","updated_at":"2027-01-01T01:45:10Z","published_at":"2027-01-01T01:45:10Z","assets":[{"id":981233688,"node_id":"RA_kwDOUy-3As46fHAY","name":"datarig-v0.68.2-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14948954,"digest":"sha256:edd682045f13a1f40660cafe71ad6a7aa98323173e36d5e2862455794f0d55f7","download_count":6,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233693,"node_id":"RA_kwDOUy-3As46fHAd","name":"datarig-v0.68.2-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:43f188a3fbc8c352926a94b66c50f559c6de211083a68cc117a7a9d39cd35a58","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"},{"id":981233692,"node_id":"RA_kwDOUy-3As46fHAc","name":"datarig-v0.68.2-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16335050,"digest":"sha256:12695d16ef5bbef0b413488b938202b7f310ffb5cf9e289ba1e59bb14bd3adca","download_count":1,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233690,"node_id":"RA_kwDOUy-3As46fHAa","name":"datarig-v0.68.2-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:dc0377d373ea666f64da4e5cb905f35643e9a36d5289ec2b937fe244f92e54ae","download_count":1,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"},{"id":981233727,"node_id":"RA_kwDOUy-3As46fHA_","name":"datarig-v0.68.2-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16062979,"digest":"sha256:8e0e4fa244fc0770e6a8f30b16794bc8cf8fab4bef7bc70a5886ab7cf23456c3","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233730,"node_id":"RA_kwDOUy-3As46fHBC","name":"datarig-v0.68.2-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:b28672b9cec7862dc4403d35135908843742d7f3e7f88668766468d4ca2afd8e","download_count":1,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233776,"node_id":"RA_kwDOUy-3As46fHBw","name":"datarig-v0.68.2-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":16869315,"digest":"sha256:49da3ea25e1e71049d58a96fbe25be37b40f79004f077815733711399bdfe82a","download_count":1,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233788,"node_id":"RA_kwDOUy-3As46fHB8","name":"datarig-v0.68.2-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:46f46331b073dd855c512329756a40a6ae1a3786f21b00218660d83522c18c2d","download_count":1,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233800,"node_id":"RA_kwDOUy-3As46fHCI","name":"datarig-v0.68.2-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":17503246,"digest":"sha256:022fca5ebbdabce5c01d856e9e189ba3e118c3bbe32aeb8b9b86ffae29747c53","download_count":2,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:10Z"},{"id":981233816,"node_id":"RA_kwDOUy-3As46fHCY","name":"datarig-v0.68.2-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:6bcca50256287d9b9362d912b97671bb364e41108ccc98dccad19ad984137f8a","download_count":1,"created_at":"2027-01-01T01:45:09Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233689,"node_id":"RA_kwDOUy-3As46fHAZ","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:81529124ae9ea46a14d5575e14099faa6dd8769053499ac6aa3768160851b4d2","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"}],"body":"**Reconnecting could lose uncommitted changes without a word, in 0.68.1 and every earlier version. Please update.** It needs three things:\n\n- a connection to PostgreSQL, MySQL or MariaDB with something open in a tab: a transaction that is not committed, a running query, an export or an import;\n- only the explorer's own session had ended, for example closed by a firewall because it was idle. The status bar then says \"Connection to ... lost\" while the tab goes on;\n- you did something that connects the explorer again: `Enter` on the connection, expanding it, opening a console from it, the server monitor, `:ddl`, `:relations`, `:use` in another tab, or `→` on the connection in quick connect.\n\ndatarig then closed the sessions of the tabs as well. The server rolled back what was not committed, and queries, exports and imports on that connection stopped. What the server rolled back cannot be brought back, so if this may have happened to you, look whether your last changes are in the database.\n\nNow connecting again leaves those sessions alone, also when it fails or is cancelled. A disconnect or reconnect that you ask for still closes them, and it asks first when a transaction is open or something runs. With `idle_disconnect` set, sessions that nothing used for that long are closed without a question, and an open transaction is rolled back, as before. SQL Server was not affected. The details are in [#1368](https://github.com/DokaDev/datarig/issues/1368).\n\n**Japanese needs a reader.** Every text has a Japanese translation now. Thank you, @Ogunaru, for this work. Japanese cannot be chosen yet: first a native speaker has to read the warnings and the questions before something is changed or deleted. If you would like to do that, please write in [#1266](https://github.com/DokaDev/datarig/issues/1266).\n\n### Fixed\n\n- Server monitor on MySQL: when the server refuses to end or cancel another account's session, the reason says that\n  `SYSTEM_USER` is needed as well as `CONNECTION_ADMIN` when that account holds it. Before, it read as if\n  `SYSTEM_USER` alone would do.\n- When the server ended only the explorer's session of a connection, connecting it again (`Enter` or expanding it in\n  the explorer, a new console, the server monitor, `→` in quick connect) closed the sessions of its tabs too, and the\n  server rolled back their open transactions without a word. Now they stay, also when the reconnect fails or is\n  cancelled, and so do an import and an export that run. A disconnect or reconnect that you ask for still closes them,\n  and it asks first when a transaction is open or something runs. With `idle_disconnect` set, sessions that nothing\n  used for that long are closed without a question, and an open transaction is rolled back, as before.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* i18n(ja): translate copy and export catalogues by @Ogunaru in https://github.com/DokaDev/datarig/pull/1366\n* i18n(ja): translate editor, explorer, relations, plan and monitor catalogues by @Ogunaru in https://github.com/DokaDev/datarig/pull/1369\n* fix(monitor): say that MySQL needs SYSTEM_USER as well by @DokaDev in https://github.com/DokaDev/datarig/pull/1372\n* fix: leave the sessions alone that are still there when a connection opens again by @DokaDev in https://github.com/DokaDev/datarig/pull/1374\n* chore(release): 0.68.2 by @DokaDev in https://github.com/DokaDev/datarig/pull/1377\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.68.1...v0.68.2","mentions_count":2}
+{"id":506023113,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUy-3As4eKUzJ","tag_name":"v0.68.2","target_commitish":"main","name":"v0.68.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-01T01:25:32Z","updated_at":"2027-01-01T01:45:10Z","published_at":"2027-01-01T01:45:10Z","assets":[{"id":981233688,"node_id":"RA_kwDOUy-3As46fHAY","name":"datarig-v0.68.2-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":14948954,"digest":"sha256:edd682045f13a1f40660cafe71ad6a7aa98323173e36d5e2862455794f0d55f7","download_count":13,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233693,"node_id":"RA_kwDOUy-3As46fHAd","name":"datarig-v0.68.2-aarch64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":110,"digest":"sha256:43f188a3fbc8c352926a94b66c50f559c6de211083a68cc117a7a9d39cd35a58","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"},{"id":981233692,"node_id":"RA_kwDOUy-3As46fHAc","name":"datarig-v0.68.2-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16335050,"digest":"sha256:12695d16ef5bbef0b413488b938202b7f310ffb5cf9e289ba1e59bb14bd3adca","download_count":3,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233690,"node_id":"RA_kwDOUy-3As46fHAa","name":"datarig-v0.68.2-aarch64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":115,"digest":"sha256:dc0377d373ea666f64da4e5cb905f35643e9a36d5289ec2b937fe244f92e54ae","download_count":1,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"},{"id":981233727,"node_id":"RA_kwDOUy-3As46fHA_","name":"datarig-v0.68.2-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":16062979,"digest":"sha256:8e0e4fa244fc0770e6a8f30b16794bc8cf8fab4bef7bc70a5886ab7cf23456c3","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233730,"node_id":"RA_kwDOUy-3As46fHBC","name":"datarig-v0.68.2-x86_64-apple-darwin.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:b28672b9cec7862dc4403d35135908843742d7f3e7f88668766468d4ca2afd8e","download_count":1,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233776,"node_id":"RA_kwDOUy-3As46fHBw","name":"datarig-v0.68.2-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":16869315,"digest":"sha256:49da3ea25e1e71049d58a96fbe25be37b40f79004f077815733711399bdfe82a","download_count":2,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233788,"node_id":"RA_kwDOUy-3As46fHB8","name":"datarig-v0.68.2-x86_64-pc-windows-msvc.zip.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":109,"digest":"sha256:46f46331b073dd855c512329756a40a6ae1a3786f21b00218660d83522c18c2d","download_count":1,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:08Z"},{"id":981233800,"node_id":"RA_kwDOUy-3As46fHCI","name":"datarig-v0.68.2-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":17503246,"digest":"sha256:022fca5ebbdabce5c01d856e9e189ba3e118c3bbe32aeb8b9b86ffae29747c53","download_count":9,"created_at":"2027-01-01T01:45:08Z","updated_at":"2027-01-01T01:45:10Z"},{"id":981233816,"node_id":"RA_kwDOUy-3As46fHCY","name":"datarig-v0.68.2-x86_64-unknown-linux-gnu.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":114,"digest":"sha256:6bcca50256287d9b9362d912b97671bb364e41108ccc98dccad19ad984137f8a","download_count":1,"created_at":"2027-01-01T01:45:09Z","updated_at":"2027-01-01T01:45:09Z"},{"id":981233689,"node_id":"RA_kwDOUy-3As46fHAZ","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":557,"digest":"sha256:81529124ae9ea46a14d5575e14099faa6dd8769053499ac6aa3768160851b4d2","download_count":2,"created_at":"2027-01-01T01:45:07Z","updated_at":"2027-01-01T01:45:07Z"}],"body":"**Reconnecting could lose uncommitted changes without a word, in 0.68.1 and every earlier version. Please update.** It needs three things:\n\n- a connection to PostgreSQL, MySQL or MariaDB with something open in a tab: a transaction that is not committed, a running query, an export or an import;\n- only the explorer's own session had ended, for example closed by a firewall because it was idle. The status bar then says \"Connection to ... lost\" while the tab goes on;\n- you did something that connects the explorer again: `Enter` on the connection, expanding it, opening a console from it, the server monitor, `:ddl`, `:relations`, `:use` in another tab, or `→` on the connection in quick connect.\n\ndatarig then closed the sessions of the tabs as well. The server rolled back what was not committed, and queries, exports and imports on that connection stopped. What the server rolled back cannot be brought back, so if this may have happened to you, look whether your last changes are in the database.\n\nNow connecting again leaves those sessions alone, also when it fails or is cancelled. A disconnect or reconnect that you ask for still closes them, and it asks first when a transaction is open or something runs. With `idle_disconnect` set, sessions that nothing used for that long are closed without a question, and an open transaction is rolled back, as before. SQL Server was not affected. The details are in [#1368](https://github.com/DokaDev/datarig/issues/1368).\n\n**Japanese needs a reader.** Every text has a Japanese translation now. Thank you, @Ogunaru, for this work. Japanese cannot be chosen yet: first a native speaker has to read the warnings and the questions before something is changed or deleted. If you would like to do that, please write in [#1266](https://github.com/DokaDev/datarig/issues/1266).\n\n### Fixed\n\n- Server monitor on MySQL: when the server refuses to end or cancel another account's session, the reason says that\n  `SYSTEM_USER` is needed as well as `CONNECTION_ADMIN` when that account holds it. Before, it read as if\n  `SYSTEM_USER` alone would do.\n- When the server ended only the explorer's session of a connection, connecting it again (`Enter` or expanding it in\n  the explorer, a new console, the server monitor, `→` in quick connect) closed the sessions of its tabs too, and the\n  server rolled back their open transactions without a word. Now they stay, also when the reconnect fails or is\n  cancelled, and so do an import and an export that run. A disconnect or reconnect that you ask for still closes them,\n  and it asks first when a transaction is open or something runs. With `idle_disconnect` set, sessions that nothing\n  used for that long are closed without a question, and an open transaction is rolled back, as before.\n\nThe archives are for macOS and Linux (arm64 and x86_64) and Windows (x86_64); SHA256SUMS lists their checksums. The Windows build is untested: CI builds it and runs its tests, but nobody has used datarig on Windows yet.\n\n\n## What's Changed\n* i18n(ja): translate copy and export catalogues by @Ogunaru in https://github.com/DokaDev/datarig/pull/1366\n* i18n(ja): translate editor, explorer, relations, plan and monitor catalogues by @Ogunaru in https://github.com/DokaDev/datarig/pull/1369\n* fix(monitor): say that MySQL needs SYSTEM_USER as well by @DokaDev in https://github.com/DokaDev/datarig/pull/1372\n* fix: leave the sessions alone that are still there when a connection opens again by @DokaDev in https://github.com/DokaDev/datarig/pull/1374\n* chore(release): 0.68.2 by @DokaDev in https://github.com/DokaDev/datarig/pull/1377\n\n\n**Full Changelog**: https://github.com/DokaDev/datarig/compare/v0.68.1...v0.68.2","mentions_count":2}
